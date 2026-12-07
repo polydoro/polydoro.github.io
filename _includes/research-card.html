@@ -1,0 +1,8 @@
+<article style="margin: 1.5rem 0 2rem;">
+  <h3 style="margin-bottom: .75rem;"><a href="{{ include.paper.url | relative_url }}">{{ include.paper.title | escape }}</a></h3>
+  <a href="{{ include.paper.url | relative_url }}" aria-label="Read the research page: {{ include.paper.title | escape }}">
+    <img src="{{ include.paper.figure | relative_url }}" alt="{{ include.paper.figure_alt | escape }}" style="display:block;width:80%;max-width:100%;height:auto;margin:0 auto 1rem;">
+  </a>
+  <p>{{ include.paper.summary | escape }}</p>
+  <p><a href="{{ include.paper.url | relative_url }}">Research page</a> · <a href="{{ include.paper.linkedin | escape }}">LinkedIn article</a> · <a href="{{ include.paper.repository | escape }}">GitHub repository</a></p>
+</article>
