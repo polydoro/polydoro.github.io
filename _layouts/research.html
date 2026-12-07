@@ -1,0 +1,16 @@
+---
+layout: page
+---
+<p><a href="{{ '/' | relative_url }}">← Back to home</a></p>
+{% if page.figure %}
+<figure style="margin:1.5rem 0;">
+  <img src="{{ page.figure | relative_url }}" alt="{{ page.figure_alt | escape }}" style="display:block;width:100%;height:auto;">
+  <figcaption style="font-size:.85rem;line-height:1.5;margin-top:.5rem;">{{ page.figure_caption | escape }} Source: <a href="{{ page.figure_source | escape }}">original figure</a> (CC BY 4.0).</figcaption>
+</figure>
+{% endif %}
+{{ content }}
+<h2>Resources</h2>
+<ul>
+  {% if page.linkedin %}<li><a href="{{ page.linkedin | escape }}">Read the full article on LinkedIn</a></li>{% endif %}
+  {% if page.repository %}<li><a href="{{ page.repository | escape }}">Research repository — method, results and code</a></li>{% endif %}
+</ul>
