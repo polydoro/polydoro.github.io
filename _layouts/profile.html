@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angelo Polydoro | European macroeconomics and AI research</title>
+<meta name="description" content="Angelo Polydoro, PhD. European macroeconomics, ECB policy, rates and FX. Independent research on evaluating AI agents in economics.">
+<link rel="canonical" href="https://polydoro.github.io/">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162f42;--green:#06675f;--line:#cbd5d1;--rust:#a5471e}
+body{margin:0;background:#fbfaf6;color:var(--ink);font:17px/1.58 system-ui,sans-serif}
+main,header,footer{max-width:1120px;width:89%;margin:auto}
+header,nav,.links,footer{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+header{padding:24px 0;border-bottom:1px solid var(--line)}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:5px}
+a:hover,summary:hover{color:var(--rust)}
+:focus-visible{outline:3px solid #bf672e;outline-offset:5px}
+nav,.links,.label,summary{font-size:15px;font-weight:600}
+nav a{text-decoration:none;color:var(--ink)}
+.mark{font: bold 26px Georgia,serif;letter-spacing:-2px;color:var(--green)}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font:normal 1em/1.08 Georgia,serif;letter-spacing:-.032em;text-wrap:balance}
+h1{font-size:clamp(3rem,6.9vw,6rem);margin:12px 0 28px}
+h2{font-size:clamp(2rem,3.2vw,2.9rem);margin:14px 0 20px}
+h3{font-size:26px;margin-bottom:12px}
+.bio,.paper{display:grid;gap:6%;grid-template-columns:1.06fr 1fr;align-items:center;padding:54px 0}
+.bio{align-items:start;grid-template-columns:1fr 1fr;padding:62px 0}
+.bio p+p{margin-top:16px}
+.links{justify-content:start;flex-wrap:wrap;gap:12px 24px}
+.paper{border-block:1px solid var(--line)}
+.paper p{margin-bottom:18px}
+figure{background:#f1f5f2;border-top:3px solid var(--green);padding:20px}
+svg{width:100%;display:block}
+figcaption,footer{font-size:14px;line-height:1.5}
+figcaption{margin-top:10px}
+.key{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--green)}
+.key.first{background:#b75124}
+summary{cursor:pointer;color:var(--green);margin-top:14px}
+table{width:100%;font-size:14px;text-align:right;border-collapse:collapse}
+td,th{padding:5px 0;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+.topics{padding:44px 0}
+.list{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-top:24px}
+.list p{font-size:16px}
+footer{padding:25px 0 40px;border-top:1px solid var(--line);color:#455b66}
+footer p{max-width:700px}
+@media(max-width:840px){
+.bio,.paper,.list{grid-template-columns:1fr;gap:26px;padding:33px 0}
+.list{padding:0}
+header,nav{gap:14px}
+header{padding:16px 0}
+nav{font-size:14px}
+footer{align-items:start;flex-direction:column}
+figure{padding:12px}
+body{font-size:16px}
+h1{margin:12px 0 18px}
+}
+</style>
+</head>
+<body>
+<header id="top"><span class="mark" aria-hidden="true">AP</span><nav aria-label="Main"><a href="#profile">Profile</a><a href="#research">Research</a><a href="#interests">Interests</a></nav></header>
+<main>
+<section class="bio" id="profile">
+<div><div class="label">Macroeconomist · São Paulo</div>
+<h1>Angelo Polydoro</h1>
+<div class="links"><a href="https://www.linkedin.com/in/polydoro">LinkedIn</a><a href="https://github.com/polydoro">GitHub</a></div></div>
+<div>{{ content }}</div>
+</section>
+<section class="paper" id="research">
+<div>
+<div class="label">Independent research · November 2026</div>
+<h2>Show the model an example. It beats telling it to think harder.</h2>
+<p>How much can an AI agent improve its economic research in a fixed amount of time? I tested nine models using five methods on 16 tasks drawn from euro area research.</p>
+<p>Worked examples accounted for four of the six best combinations of quality and speed. The strongest example-based approach scored 93.6 out of 100 in a median of 5.6 minutes per task. Two models scored worse with examples.</p>
+<div class="links"><a href="https://www.linkedin.com/pulse/show-model-example-beats-telling-think-harder-angelo-polydoro-fyj3f/">Read the article</a><a href="https://github.com/polydoro/macro-agent-bench">Methods and data</a></div>
+</div>
+<figure>
+<svg viewBox="0 0 438 265" role="img" aria-labelledby="graph-title graph-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="graph-title">Research quality versus time across 45 model and method combinations</title>
+<desc id="graph-desc">Four of six points on the efficient frontier used worked examples. The best such combination scored 93.6 out of 100 in 5.6 minutes. Time is on a logarithmic scale.</desc>
+<g font-family="Arial,sans-serif" font-size="12" fill="#415561"><text x="40" y="12">Mean score / 100</text>
+<path d="M40 24.0H417" stroke="#ced9d7"/><text x="31" y="28" text-anchor="end">100</text>
+<path d="M40 79.2H417" stroke="#ced9d7"/><text x="31" y="83.2" text-anchor="end">80</text>
+<path d="M40 134.4H417" stroke="#ced9d7"/><text x="31" y="138.4" text-anchor="end">60</text>
+<path d="M40 189.6H417" stroke="#ced9d7"/><text x="31" y="193.6" text-anchor="end">40</text>
+<path d="M40 217H417" stroke="#849c9e"/>
+<text x="40.0" y="235" text-anchor="middle">1.5</text>
+<text x="127.2" y="235" text-anchor="middle">3</text>
+<text x="214.5" y="235" text-anchor="middle">6</text>
+<text x="301.7" y="235" text-anchor="middle">12</text>
+<text x="417.0" y="235" text-anchor="middle">30</text>
+<text x="228" y="257" text-anchor="middle">Median minutes per task (log scale)</text></g>
+<polyline fill="none" stroke="#0a6c63" stroke-width="2" points="46.1,115.9 60.8,82.9 84.1,59.7 173.6,58.3 204.9,41.7 265.3,40.7"/>
+<circle cx="69.4" cy="116.8" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Haiku 5.5 · low effort — 66.4 in 1.90 min</title></circle>
+<circle cx="89.1" cy="64.3" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Opus 5.5 · low effort — 85.4 in 2.21 min</title></circle>
+<circle cx="89.6" cy="77.8" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Sonnet 5.5 · low effort — 80.5 in 2.23 min</title></circle>
+<circle cx="114.7" cy="122.0" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Haiku 5.5 · examples — 64.5 in 2.71 min</title></circle>
+<circle cx="120.3" cy="82.5" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6 Luna · high effort — 78.8 in 2.84 min</title></circle>
+<circle cx="134.8" cy="67.9" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6.1 Sol · low effort — 84.1 in 3.19 min</title></circle>
+<circle cx="146.6" cy="70.6" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Sonnet 5.5 · self review — 83.1 in 3.50 min</title></circle>
+<circle cx="154.1" cy="88.6" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6 Luna · examples — 76.6 in 3.71 min</title></circle>
+<circle cx="173.8" cy="61.3" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Opus 5.5 · self review — 86.5 in 4.35 min</title></circle>
+<circle cx="177.6" cy="65.1" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6.1 Sol · examples — 85.1 in 4.47 min</title></circle>
+<circle cx="179.9" cy="100.8" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6 Luna · self review — 72.2 in 4.56 min</title></circle>
+<circle cx="181.4" cy="59.6" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6 Astra · low effort — 87.1 in 4.62 min</title></circle>
+<circle cx="201.4" cy="62.9" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Opus 5.5 · external review — 85.9 in 5.41 min</title></circle>
+<circle cx="202.9" cy="63.5" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Sonnet 5.5 · external review — 85.7 in 5.47 min</title></circle>
+<circle cx="206.8" cy="91.0" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Haiku 5.5 · self review — 75.7 in 5.64 min</title></circle>
+<circle cx="209.8" cy="67.8" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6.1 Sol · self review — 84.1 in 5.78 min</title></circle>
+<circle cx="216.0" cy="109.3" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6 Luna · external review — 69.1 in 6.07 min</title></circle>
+<circle cx="216.5" cy="64.5" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Sonnet 5.5 · high effort — 85.3 in 6.10 min</title></circle>
+<circle cx="218.8" cy="74.8" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Fable 5.1 · low effort — 81.6 in 6.21 min</title></circle>
+<circle cx="226.8" cy="80.9" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Haiku 5.5 · high effort — 79.4 in 6.62 min</title></circle>
+<circle cx="227.1" cy="118.0" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Haiku 5.5 · external review — 65.9 in 6.63 min</title></circle>
+<circle cx="239.3" cy="67.2" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6.1 Sol · external review — 84.3 in 7.31 min</title></circle>
+<circle cx="252.1" cy="57.1" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6 Astra · self review — 88.0 in 8.09 min</title></circle>
+<circle cx="259.8" cy="100.8" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Kimi k3.1-pro · low effort — 72.2 in 8.61 min</title></circle>
+<circle cx="262.9" cy="91.0" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Kimi k3.1-pro · examples — 75.7 in 8.82 min</title></circle>
+<circle cx="264.2" cy="83.7" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Grok 4.7 · low effort — 78.4 in 8.91 min</title></circle>
+<circle cx="272.2" cy="58.3" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6 Astra · external review — 87.6 in 9.50 min</title></circle>
+<circle cx="272.4" cy="59.0" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Grok 4.7 · examples — 87.3 in 9.51 min</title></circle>
+<circle cx="272.8" cy="41.0" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Opus 5.5 · high effort — 93.8 in 9.54 min</title></circle>
+<circle cx="275.1" cy="50.2" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>GPT-6.1 Sol · high effort — 90.5 in 9.71 min</title></circle>
+<circle cx="291.7" cy="58.5" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Fable 5.1 · high effort — 87.5 in 11.08 min</title></circle>
+<circle cx="307.6" cy="57.7" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Fable 5.1 · self review — 87.8 in 12.58 min</title></circle>
+<circle cx="322.5" cy="50.2" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Fable 5.1 · external review — 90.5 in 14.16 min</title></circle>
+<circle cx="332.5" cy="98.9" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Kimi k3.1-pro · self review — 72.9 in 15.33 min</title></circle>
+<circle cx="334.5" cy="63.9" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Grok 4.7 · self review — 85.6 in 15.57 min</title></circle>
+<circle cx="347.2" cy="79.5" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Grok 4.7 · external review — 79.9 in 17.23 min</title></circle>
+<circle cx="354.0" cy="92.2" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Kimi k3.1-pro · external review — 75.3 in 18.18 min</title></circle>
+<circle cx="410.5" cy="103.6" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Kimi k3.1-pro · high effort — 71.1 in 28.48 min</title></circle>
+<circle cx="417.0" cy="205.3" r="3.9" fill="#879ca8" stroke="#f5f7f5" stroke-width="1"><title>Grok 4.7 · high effort — 34.3 in 30.00 min</title></circle>
+<circle cx="46.1" cy="115.9" r="5.2" fill="#08675f" stroke="#f5f7f5" stroke-width="1"><title>GPT-6 Luna · low effort — 66.7 in 1.58 min</title></circle>
+<circle cx="60.8" cy="82.9" r="5.2" fill="#b75124" stroke="#f5f7f5" stroke-width="1"><title>Sonnet 5.5 · examples — 78.6 in 1.77 min</title></circle>
+<circle cx="84.1" cy="59.7" r="5.2" fill="#b75124" stroke="#f5f7f5" stroke-width="1"><title>Opus 5.5 · examples — 87.0 in 2.13 min</title></circle>
+<circle cx="173.6" cy="58.3" r="5.2" fill="#b75124" stroke="#f5f7f5" stroke-width="1"><title>GPT-6 Astra · examples — 87.6 in 4.33 min</title></circle>
+<circle cx="204.9" cy="41.7" r="5.2" fill="#b75124" stroke="#f5f7f5" stroke-width="1"><title>Fable 5.1 · examples — 93.6 in 5.56 min</title></circle>
+<circle cx="265.3" cy="40.7" r="5.2" fill="#08675f" stroke="#f5f7f5" stroke-width="1"><title>GPT-6 Astra · high effort — 94.0 in 8.98 min</title></circle></svg>
+<figcaption>Each dot represents one model and method. The line connects the highest scores within each time budget.</figcaption>
+<figcaption><span class="key first"></span>Worked examples on the frontier<br><span class="key"></span>Other methods on the frontier</figcaption>
+<details><summary>View the six frontier results</summary>
+<table><thead><tr><th>Model and method</th><th>Minutes</th><th>Score</th></tr></thead>
+<tbody><tr><td>GPT-6 Luna · low effort</td><td>1.6</td><td>66.7</td></tr>
+<tr><td>Sonnet 5.5 · examples</td><td>1.8</td><td>78.6</td></tr>
+<tr><td>Opus 5.5 · examples</td><td>2.1</td><td>87.0</td></tr>
+<tr><td>GPT-6 Astra · examples</td><td>4.3</td><td>87.6</td></tr>
+<tr><td>Fable 5.1 · examples</td><td>5.6</td><td>93.6</td></tr>
+<tr><td>GPT-6 Astra · high effort</td><td>9.0</td><td>94.0</td></tr></tbody></table></details>
+</figure>
+</section>
+<section class="topics" id="interests">
+<h2 class="label">Research interests</h2>
+<div class="list">
+<div><h3>Monetary policy</h3><p>Which movements in services prices tell us something persistent about inflation, and when should they change the outlook for the ECB?</p></div>
+<div><h3>Household beliefs</h3><p>How do incomplete information and non-Bayesian beliefs change the way households respond to policy in heterogeneous-agent New Keynesian (HANK) models?</p></div>
+<div><h3>Formal verification</h3><p>Can a proof assistant such as Lean help economists identify exactly which assumptions a theorem needs?</p></div>
+</div></section>
+<aside style="border-top:1px solid var(--line);padding:24px 0;font:italic 20px/1.5 Georgia,serif;color:var(--green)">Leaves may be sorry. Branches must be certain. Promotion eliminates apology. Certification tolerates none.</aside>
+</main>
+<footer><p>This is my personal website. My independent research and views are my own. My employer bears no responsibility for them.</p><a href="#top">Back to top</a></footer>
+</body></html>
