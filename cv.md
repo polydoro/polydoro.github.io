@@ -55,8 +55,9 @@ Macroeconomist (PhD, University of Rochester) and former rates and FX portfolio 
 **Published**
 
 - **"Show the model an example. It beats telling it to think harder."** — LinkedIn article on LLM evaluation, Nov 2026. [Read on this site](/show-the-model-an-example/) \| [LinkedIn](https://www.linkedin.com/pulse/show-model-example-beats-telling-think-harder-angelo-polydoro-fyj3f/)
-- **"An AI research harness for real-world problems"** — building a harness where LLM agents propose and critique research on problems without an automatic verifier (article awaiting compliance review).
-- **"Can AI learn to train AI?"** — article on AI learning to train AI, awaiting compliance review.
+- **"Lakatos Meets Lean: When Proving the Theorem Is Not Enough"** — LinkedIn article on AI agents proving mechanism-design theorems in Lean, and what a checked proof does not certify, Dec 2026. [Read on this site](/lakatos-meets-lean/) \| [LinkedIn](https://www.linkedin.com/pulse/lakatos-meets-lean-when-proving-theorem-enough-angelo-polydoro-2jrtf/)
+- **"An AI research harness for real-world problems"** — LinkedIn article, Dec 2026: AI agents propose explanations as runnable models, a separate deterministic program scores them on held-out data, and the agents see only ranks; the harness is also a [downloadable skill](/research-harness/). [Read on this site](/ai-research-harness/)
+- **"Can AI learn to train AI?"** — article on AI learning to train AI; approved for publication, forthcoming Jan 2027.
 
 **Ongoing**
 
