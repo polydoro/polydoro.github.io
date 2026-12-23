@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} | Angelo Polydoro</title>
+<meta name="description" content="{{ page.title }} — an article by Angelo Polydoro.">
+<link rel="canonical" href="https://polydoro.github.io{{ page.url }}">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162f42;--green:#06675f;--line:#cbd5d1;--rust:#a5471e}
+body{margin:0;background:#fbfaf6;color:var(--ink);font:17px/1.58 system-ui,sans-serif}
+main,header,footer{max-width:1120px;width:89%;margin:auto}
+header,nav,.links,footer{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+header{padding:24px 0;border-bottom:1px solid var(--line)}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:5px}
+a:hover,summary:hover{color:var(--rust)}
+:focus-visible{outline:3px solid #bf672e;outline-offset:5px}
+nav,.links,.label,summary{font-size:15px;font-weight:600}
+nav a{text-decoration:none;color:var(--ink)}
+.mark{font: bold 26px Georgia,serif;letter-spacing:-2px;color:var(--green)}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font:normal 1em/1.08 Georgia,serif;letter-spacing:-.032em;text-wrap:balance}
+h1{font-size:clamp(3rem,6.9vw,6rem);margin:12px 0 28px}
+h2{font-size:clamp(2rem,3.2vw,2.9rem);margin:14px 0 20px}
+h3{font-size:26px;margin-bottom:12px}
+.bio,.paper{display:grid;gap:6%;grid-template-columns:1.06fr 1fr;align-items:center;padding:54px 0}
+.bio{align-items:start;grid-template-columns:1fr 1fr;padding:62px 0}
+.bio p+p{margin-top:16px}
+.links{justify-content:start;flex-wrap:wrap;gap:12px 24px}
+.paper{border-block:1px solid var(--line)}
+.paper p{margin-bottom:18px}
+figure{background:#f1f5f2;border-top:3px solid var(--green);padding:20px}
+svg{width:100%;display:block}
+figcaption,footer{font-size:14px;line-height:1.5}
+figcaption{margin-top:10px}
+.key{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--green)}
+.key.first{background:#b75124}
+summary{cursor:pointer;color:var(--green);margin-top:14px}
+table{width:100%;font-size:14px;text-align:right;border-collapse:collapse}
+td,th{padding:5px 0;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+.topics{padding:44px 0}
+.list{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-top:24px}
+.list p{font-size:16px}
+footer{padding:25px 0 40px;border-top:1px solid var(--line);color:#455b66}
+footer p{max-width:700px}
+@media(max-width:840px){
+.bio,.paper,.list{grid-template-columns:1fr;gap:26px;padding:33px 0}
+.list{padding:0}
+header,nav{gap:14px}
+header{padding:16px 0}
+nav{font-size:14px}
+footer{align-items:start;flex-direction:column}
+figure{padding:12px}
+body{font-size:16px}
+h1{margin:12px 0 18px}
+}
+</style>
+<style>
+.article{max-width:780px;margin:0 auto;padding:48px 0 8px}
+.article h1{font-size:clamp(2.1rem,4.6vw,3.3rem);margin:10px 0 26px}
+.article p{margin-bottom:18px}
+.article h2{font-size:29px;margin:38px 0 16px}
+.article ul,.article ol{margin:0 0 18px;padding-left:1.35em}
+.article li{margin-bottom:7px}
+.article figure{margin:30px 0}
+.article img{width:100%;display:block}
+.backlink{font-size:15px;font-weight:600;margin-bottom:22px}
+.backlink a{text-decoration:none}
+</style>
+</head>
+<body>
+<header id="top"><span class="mark" aria-hidden="true">AP</span><nav aria-label="Main"><a href="/#profile">Profile</a><a href="/#research">Research</a><a href="/#interests">Interests</a></nav></header>
+<main>
+<article class="article">
+<p class="backlink"><a href="/">← Angelo Polydoro</a></p>
+<div class="label">{{ page.kicker }}</div>
+<h1>{{ page.title }}</h1>
+{{ content }}
+</article>
+</main>
+<footer><p>Disclaimer: this is a personal project. It is not related to my employer, which bears no responsibility for it. The views and conclusions, and any errors, are my own. They do not represent my employer's investment views and are not investment recommendations.</p><a href="#top">Back to top</a></footer>
+</body></html>
