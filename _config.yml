@@ -1,5 +1,6 @@
 title: Angelo Polydoro
 description: Applied Macroeconomics, Incomplete Information and Formal Verification
+url: "https://polydoro.github.io"
 theme: minima
 
 minima:
@@ -7,3 +8,6 @@ minima:
 
 markdown: kramdown
 header_pages: []
+
+plugins:
+  - jekyll-sitemap
